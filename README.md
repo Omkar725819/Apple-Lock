@@ -1,27 +1,26 @@
 Apple Lock for Android
 
-Apple Lock lets you lock selected apps with a PIN, pattern, or biometrics on supported devices. You can customize the look of the lock screen and its unlock animation.
+Apple Lock protects selected apps with a PIN, pattern, or biometric unlock on supported devices. It offers customizable Apple-inspired lock screens.
 
-Current release: v5.6.1 Standard
+Current release: v5.6.2 Standard
 
-Requires Android 12 or newer. Download the signed APK from the release page:
+Requires Android 12 or newer. Download AppleLock-v5.6.2-standard.apk from:
+https://github.com/Omkar725819/Apple-Lock/releases/tag/v5.6.2
 
-https://github.com/Omkar725819/Apple-Lock/releases/tag/v5.6.1
+What’s new in 5.6.2
 
-After installing, open Apple Lock, choose the apps you want to protect, and follow the permission prompts for the features you turn on.
+• Star Our Repo is available in Support Us and in Settings, below More Products From Us. It opens the GitHub page; starring is optional.
+• The notch and Dynamic Island sensor dot is white instead of yellow. The black background and shape are unchanged.
 
-This repository distributes the APK. It does not contain the app source code.
+Fresh install only
 
-Installing from GitHub and granting access
+Android will not install this APK over v5.6.1 because the signing key differs. Keep your existing installation if you need its settings or local data. Uninstalling removes local app data.
 
-1. Download AppleLock-v5.6.1-standard.apk from the release page above. When Android asks, allow installs from the app that opens the APK, such as your browser or file manager. You can turn off Allow from this source after installing. This setting permits the installation only; it does not grant Accessibility access.
+Installation and permissions
 
-2. Open Apple Lock and follow its setup prompts. If Android 13 or newer shows Restricted setting when you try to enable Apple Lock in Accessibility, open Settings → Apps → Apple Lock → More (⋮) → Allow restricted settings. Confirm if prompted, then return to Settings → Accessibility → Installed or Downloaded apps → Apple Lock and enable its service. Menu names vary by device. If you do not see a restricted-setting warning, skip that step.
+1. Open the APK from your browser or file manager. If Android asks, allow installs from that app only; you can turn the setting off afterward.
+2. Open Apple Lock and follow its setup prompts. The Standard APK uses Usage Access for app detection. Grant only the permissions required for the features you use.
+3. If you use a separate Apple Lock build with an Accessibility service and Android 13 or newer blocks that setting, review the warning first. Only for a build you trust: Settings → Apps → Apple Lock → More (⋮) → Allow restricted settings. Then return to Accessibility to enable the service. Skip this for the Standard APK. Accessibility is sensitive because it can read screen content and interact with apps.
+4. On Samsung Galaxy devices, Auto Blocker may prevent sideloading. Review the warning in Settings → Security and privacy → Auto Blocker. Do not bypass work, school, or parental restrictions or ignore Play Protect warnings.
 
-3. Only grant Accessibility if you trust the APK and want Apple Lock to detect when a protected app opens. Accessibility is sensitive: a service can read screen content and interact with apps. Allow restricted settings does not enable the service by itself.
-
-4. On Samsung Galaxy devices, Auto Blocker may stop the APK from installing before these steps are available. Check Settings → Security and privacy → Auto Blocker and read the warning. Do not bypass a work, school, or parental restriction, and do not turn off Play Protect to ignore a security warning.
-
-Android help: https://support.google.com/android/answer/12623953?hl=en
-
-Samsung help: https://www.samsung.com/in/support/mobile-devices/protect-your-galaxy-device-with-the-new-auto-blocker-feature/
+Only the APK is uploaded to Releases. The GitHub tag archives contain repository documentation, not application source code.
